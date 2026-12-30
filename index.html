@@ -207,4 +207,12 @@ links.forEach((a,i)=>a.addEventListener('click',e=>{e.preventDefault();if(engine
 @keyframes cinematicPull{from{transform:translateX(12%) scale(1)}to{transform:translateX(0) translateY(12vh) scale(.48)}}
 @keyframes cinematicSettle{0%{opacity:0;transform:scale(1.25) translateY(25px)}25%{opacity:.25}100%{opacity:1;transform:none}}
 @media(prefers-reduced-motion:reduce){#cover.crossfade-cover,#cover.crossfade-cover .volume,#story.opening-arrival{animation:none}}
+</style><style>
+.physical-hunt>.chapter-left,.physical-hunt>.chapter-right{padding:19% 20% 34%;justify-content:flex-start;min-height:0}
+.physical-hunt .hunt,.chapter-left:has(.hunt-left) .hunt,#hunt .hunt{gap:clamp(3px,.7vw,7px);margin:4px 0}
+.physical-hunt .hunt label,.chapter-left:has(.hunt-left) .hunt label,#hunt .hunt label{line-height:1.18;font-size:clamp(10px,2.5vw,15px);overflow-wrap:anywhere}
+.physical-hunt .chapter-intro,.chapter-left:has(.hunt-left) .chapter-intro{margin:4px 0;line-height:1.2}
+.physical-hunt .chapter-left>h2,.chapter-left:has(.hunt-left)>h2{font-size:clamp(13px,3vw,24px);margin:4px 0;line-height:1.12}
+.physical-hunt .chapter-right section,.physical-hunt .chapter-left{min-height:0;overflow:auto;overscroll-behavior:contain}
+.physical-hunt .note,#hunt .note{font-size:clamp(9px,2vw,12px);line-height:1.15;margin:5px 0}
 </style></body></html>
