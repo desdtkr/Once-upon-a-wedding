@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Once Upon a Wedding//Invitation//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:destiny-bryan-20270214@afairytaleinthemaking.netlify.app
+DTSTAMP:20261231T230000Z
+DTSTART:20270214T223000Z
+SUMMARY:Destiny & Bryan's Wedding
+LOCATION:Indian Springs Community Center\, 266 Pichetto Trail\, Livingston\, TX 77351
+DESCRIPTION:Guest arrival 4:30 PM Central. Ceremony 5 PM. Reception to follow. RSVP by January 31.\nhttps://afairytaleinthemaking.netlify.app/invite.html
+URL:https://afairytaleinthemaking.netlify.app/invite.html
+END:VEVENT
+END:VCALENDAR
